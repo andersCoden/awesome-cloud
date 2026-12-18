@@ -36,6 +36,7 @@
 * [Vultr](https://www.vultr.com/) - Global cloud hosting.
 * [Hetzner Cloud](https://www.hetzner.com/cloud) - Cost-effective cloud in Europe.
 * [Flying Circus](https://flyingcircus.io/) - NixOS-powered cloud for IaC and managed application operations.
+* [Dorca Cloud](https://dorca.dev/) - German PaaS, deploy apps from your terminal, Git, SDK or MCP; EU/GDPR hosting, no Kubernetes.
 
 ---
 
